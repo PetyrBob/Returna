@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Returna logo – exported from Figma ("Returna Brand" file) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+    <path android:pathData="M239.238 284.952C239.238 297.576 203.762 307.81 160 307.81C116.238 307.81 80.762 297.576 80.762 284.952C80.762 272.329 116.238 262.095 160 262.095C203.762 262.095 239.238 272.329 239.238 284.952Z" android:strokeColor="#14B8A6" android:strokeAlpha="0.5" android:strokeWidth="6.09524" />
+    <path android:pathData="M160 297.905C185.247 297.905 205.714 292.106 205.714 284.952C205.714 277.799 185.247 272 160 272C134.753 272 114.286 277.799 114.286 284.952C114.286 292.106 134.753 297.905 160 297.905Z" android:fillColor="#14B8A6" />
+    <path android:pathData="M160 292.571C160 292.571 53.3334 198.095 53.3334 109.714C53.3334 81.4245 64.5714 54.2934 84.5753 34.2896C104.579 14.2857 131.71 3.04762 160 3.04762C188.29 3.04762 215.421 14.2857 235.425 34.2896C255.429 54.2934 266.667 81.4245 266.667 109.714C266.667 198.095 160 292.571 160 292.571Z" android:fillColor="#2563EB" />
+    <path android:pathData="M121.6 113.524C121.6 122.475 124.254 131.225 129.227 138.667C134.2 146.11 141.268 151.911 149.538 155.336C157.808 158.761 166.907 159.658 175.686 157.911C184.465 156.165 192.53 151.855 198.859 145.525C205.188 139.196 209.499 131.132 211.245 122.353C212.991 113.574 212.095 104.474 208.669 96.2046C205.244 87.935 199.443 80.8668 192.001 75.8939C184.558 70.9209 175.808 68.2667 166.857 68.2667C154.205 68.3143 142.061 73.2511 132.965 82.0449L121.6 93.4095" android:strokeColor="#FFFFFF" android:strokeWidth="18.1029" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M121.6 68.2667V93.4095H146.743" android:strokeColor="#FFFFFF" android:strokeWidth="18.1029" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

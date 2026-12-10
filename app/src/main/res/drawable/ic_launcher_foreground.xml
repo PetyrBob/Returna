@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Returna logo – exported from Figma ("Returna Brand" file) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="512"
+        android:pivotY="549"
+        android:scaleX="0.08553"
+        android:scaleY="0.08553"
+        android:translateX="-458"
+        android:translateY="-495">
+        <path android:pathData="M695.467 800C695.467 829.455 613.326 853.333 512 853.333C410.674 853.333 328.533 829.455 328.533 800C328.533 770.545 410.674 746.667 512 746.667C613.326 746.667 695.467 770.545 695.467 800Z" android:strokeColor="#2DD4BF" android:strokeAlpha="0.45" android:strokeWidth="14.9333" />
+        <path android:pathData="M512 830.72C570.91 830.72 618.667 816.966 618.667 800C618.667 783.034 570.91 769.28 512 769.28C453.09 769.28 405.333 783.034 405.333 800C405.333 816.966 453.09 830.72 512 830.72Z" android:fillColor="#14B8A6" />
+        <path android:pathData="M512 796.16C512 796.16 308.907 616.277 308.907 448C308.907 394.136 330.304 342.479 368.391 304.391C406.479 266.304 458.136 244.907 512 244.907C565.864 244.907 617.521 266.304 655.609 304.391C693.696 342.479 715.093 394.136 715.093 448C715.093 616.277 512 796.16 512 796.16Z" android:fillColor="#FFFFFF" />
+        <path android:pathData="M438.886 455.253C438.886 472.296 443.94 488.956 453.409 503.127C462.877 517.297 476.335 528.342 492.08 534.864C507.826 541.386 525.152 543.092 541.867 539.767C558.582 536.442 573.936 528.235 585.987 516.184C598.038 504.133 606.245 488.779 609.57 472.064C612.895 455.349 611.188 438.023 604.666 422.278C598.144 406.532 587.1 393.074 572.929 383.606C558.759 374.138 542.099 369.084 525.056 369.084C500.966 369.174 477.844 378.574 460.525 395.318L438.886 416.956" android:strokeColor="#2563EB" android:strokeWidth="34.4678" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M438.886 369.084V416.956H486.758" android:strokeColor="#2563EB" android:strokeWidth="34.4678" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    </group>
+</vector>
